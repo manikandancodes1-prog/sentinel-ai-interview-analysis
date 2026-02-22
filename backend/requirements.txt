@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+websockets
+opencv-python
+mediapipe
+librosa
+openai
+sqlalchemy
+psycopg2-binary
+python-multipart
